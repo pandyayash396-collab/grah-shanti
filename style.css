@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond&display=swap');
 :root{--bg:#0d3b40;--card:#fbf3e4;--gold:#d5a84b;--rani:#9c1f4e;--ink:#3b2a2a}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Rasa',Georgia,serif;text-align:center}
 main{max-width:480px;margin:auto;padding:14px}
@@ -23,3 +24,4 @@ h1,h2,h3,.arch h2{font-family:'Kalnia',Georgia,serif}
 /* arch-shaped paintings */
 article img{width:240px;border-radius:120px 120px 12px 12px;border:3px double var(--gold);padding:5px}
 body{font-size:19px}
+h1,.arch h2{font-family:'Cormorant Garamond',serif}
