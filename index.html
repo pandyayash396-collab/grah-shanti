@@ -1,16 +1,210 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
-<title>Sarvangi &amp; Yash | Wedding Invitation</title><link rel="stylesheet" href="style.css"></head><body>
-<div id="cover"><div class="arch"><p>॥ શુભ વિવાહ ॥</p><h2>Sarvangi<br>&amp; Yash</h2><button id="open">Open invitation</button></div></div>
-<main>
-<header><img class="ganesha" src="ganesha.jpg" alt="Lord Ganesha"><p>॥ શ્રી ગણેશાય નમઃ ॥</p><p>With the blessings of our elders, we invite you to the wedding of</p>
-<h1>Sarvangi</h1><p class="parents">Daughter of<br>Ragini (Sarika) Trivedi &amp; Nilesh Trivedi</p><div class="amp">&amp;</div>
-<h1>Yash</h1><p class="parents">Son of<br>Trusha Pandya &amp; Bhadresh Pandya</p><p class="date">27 &amp; 28 February 2027</p></header>
-<section><article><img src="ganesha.jpg" alt=""><h3>Matruka Sthapan</h3><p>Invoking the blessings of the mother goddesses</p><p class="when">Saturday, 27 February 2027<br><b>4:00 PM</b></p></article><article><img src="haldi.jpg" alt=""><h3>Haldi</h3><p>Turmeric, flowers and laughter</p><p class="when">Saturday, 27 February 2027<br><b>5:00 PM</b></p></article><article><img src="sangeet.jpg" alt=""><h3>Sangeet &amp; Garba</h3><p>An evening of music and dance</p><p class="when">Saturday, 27 February 2027<br><b>7:00 PM</b></p></article><article><img src="grah-shanti.jpg" alt=""><h3>Grah Satak</h3><p>A puja for peace and harmony</p><p class="when">Sunday, 28 February 2027<br><b>8:00 AM</b></p></article><article><img src="wedding.jpg" alt=""><h3>Hasta Melap</h3><p>The sacred joining of hands</p><p class="when">Sunday, 28 February 2027<br><b>12:36 PM</b></p></article></section>
-<section><h2>Venue</h2><p><b>Bombay Grain, Titthal Beach Road, Valsad</b></p><a class="btn" href="https://share.google/EAkcbLLNscx3LYrM9" target="_blank" rel="noopener">Get directions</a></section>
-  <section class="couple"><h2>The Bride &amp; Groom</h2><img src="couple.jpeg" alt="Sarvangi and Yash" onerror="this.parentNode.remove()"></section>
 
-  <section><h1> Bride &amp; Groom</h1><h2><img class="couple" src="couple.jpg"></h2></div></section>
-  <section><h2>Counting down to the wedding</h2><div id="count"></div></section>
-  
-<footer><p>With love,<br>Trivedi Family</p><img src="lotus-pond.jpg" alt=""></footer>
-</main><script src="config.js"></script><script src="app.js"></script></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Sarvangi &amp; Yash | Wedding Invitation</title>
+<!-- ===== SHARE PREVIEW: change the address below if your site is different ===== -->
+<meta name="description" content="With joy, we invite you to the wedding of Sarvangi & Yash. 27 & 28 February 2027, Bombay Grain.">
+<meta name="theme-color" content="#0d3b40">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sarvangi & Yash | Wedding Invitation">
+<meta property="og:description" content="27 & 28 February 2027 at Bombay Grain">
+<meta property="og:url" content="https://pandyayash396-collab.github.io/grah-shanti/">
+<meta property="og:image" content="https://pandyayash396-collab.github.io/grah-shanti/wedding.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kalnia&family=Rasa&display=swap">
+<style>
+:root{--bg:#0d3b40;--card:#fbf3e4;--gold:#d5a84b;--rani:#9c1f4e;--ink:#3b2a2a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Rasa',Georgia,serif;text-align:center}
+main{max-width:480px;margin:auto;padding:14px}
+header,section,footer{background:var(--card);border:2px solid var(--gold);outline:1px solid var(--gold);outline-offset:-8px;border-radius:18px;padding:30px 22px;margin-bottom:18px}
+header{border-radius:240px 240px 18px 18px;padding-top:50px}
+img{max-width:100%;border-radius:14px}
+.ganesha{width:150px;mix-blend-mode:multiply}
+h1,h2,h3{color:var(--rani);font-weight:400;line-height:1.25;margin:8px 0}
+h1{font:400 48px/1.3 'Kalnia',Georgia,serif}
+.amp{color:var(--gold);font-size:34px}
+.parents{color:var(--bg);margin:0}
+.date{color:var(--rani);font-size:20px}
+article{padding:18px 0}
+article+article{border-top:1px dashed var(--gold)}
+article img{width:220px}
+.motif{font-size:56px;color:var(--gold)}
+#count{display:flex;justify-content:center;gap:8px}
+#count div{background:var(--bg);color:var(--card);border-radius:12px;padding:10px 4px;width:74px;font-size:13px}
+#count b{display:block;font-size:26px;color:var(--gold)}
+input,select,button,.btn{width:100%;font:inherit;padding:12px;margin:6px 0;border:1px solid var(--gold);border-radius:30px;background:#fff;color:var(--ink)}
+button,.btn{display:inline-block;background:var(--rani);color:#fff;cursor:pointer;text-decoration:none}
+.arch{width:min(320px,85vw);background:var(--card);border:6px double var(--gold);border-radius:180px 180px 20px 20px;padding:70px 24px 30px}
+.arch h2{font:400 40px/1.4 'Kalnia',Georgia,serif}
+.player{position:fixed;right:14px;bottom:14px;width:auto;padding:8px 16px;z-index:4;border:1px solid var(--gold)}
+h1,h2,h3,.arch h2{font-family:'Kalnia',Georgia,serif}
+body{font-size:19px}
+article img{width:240px;border-radius:120px 120px 12px 12px;border:3px double var(--gold);padding:5px}
+
+/* ===== OPENING DOORS ===== */
+#cover{position:fixed;inset:0;z-index:5;display:flex;align-items:center;justify-content:center}
+#cover::before,#cover::after{content:"";position:absolute;top:0;bottom:0;width:50.2%;background:var(--bg) repeating-linear-gradient(45deg,transparent 0 22px,#d5a84b18 22px 24px);transition:transform 1.6s cubic-bezier(.7,0,.2,1) .4s}
+#cover::before{left:0;border-right:2px solid var(--gold)}
+#cover::after{right:0;border-left:2px solid var(--gold)}
+.arch{position:relative;z-index:1;transition:opacity .6s,transform .6s}
+#cover.gone{pointer-events:none}
+#cover.gone::before{transform:translateX(-101%)}
+#cover.gone::after{transform:translateX(101%)}
+#cover.gone .arch{opacity:0;transform:scale(.85)}
+
+/* ===== SCROLL ANIMATION (change 1s to make faster or slower) ===== */
+.reveal{opacity:0;transform:translateY(45px) scale(.97);transition:opacity 1s ease,transform 1s ease}
+.reveal.show{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<div id="cover"><div class="arch">
+<p>॥ શુભ વિવાહ ॥</p>
+<h2>Sarvangi<br>&amp; Yash</h2>
+<button id="open">Open invitation</button></div></div>
+
+<main>
+
+<!-- ===== NAMES & PARENTS ===== -->
+<header>
+<img class="ganesha" src="ganesha.jpg" alt="Lord Ganesha">
+<p>॥ શ્રી ગણેશાય નમઃ ॥</p>
+<p>With the blessings of our elders, we invite you to the wedding of</p>
+
+<h1>Sarvangi</h1>
+<p class="parents">Daughter of<br>Ragini (Sarika) Trivedi &amp; Nilesh Trivedi</p><div class="amp">&amp;</div>
+
+<h1>Yash</h1>
+<p class="parents">Son of<br>Trusha Pandya &amp; Bhadresh Pandya</p>
+<p class="date">27 &amp; 28 February 2027</p>
+</header>
+
+<section class="couple">
+<h2>The Bride &amp; Groom</h2>
+<img src="couple.jpg" alt="Sarvangi and Yash" onerror="this.parentNode.remove()">
+</section>
+
+<section>
+<h2>Counting down to the wedding</h2>
+<div id="count"></div>
+</section>
+
+<section>
+
+<!-- EVENT -->
+<article>
+<img src="ganesha.jpg" alt="">
+<h3>Matruka Sthapan</h3>
+<p>Invoking the blessings of the mother goddesses</p>
+<p class="when">Saturday, 27 February 2027<br><b>4:00 PM</b></p></article>
+
+<!-- EVENT -->
+<article>
+<img src="haldi.jpg" alt="">
+<h3>Haldi</h3>
+<p>Turmeric, flowers and laughter</p>
+<p class="when">Saturday, 27 February 2027<br><b>5:00 PM</b></p></article>
+
+<!-- EVENT -->
+<article>
+<img src="sangeet.jpg" alt="">
+<h3>Sangeet &amp; Garba</h3>
+<p>An evening of music and dance</p>
+<p class="when">Saturday, 27 February 2027<br><b>7:00 PM</b></p></article>
+
+<!-- EVENT -->
+<article>
+<img src="grah-shanti.jpg" alt="">
+<h3>Grah Satak</h3>
+<p>A puja for peace and harmony</p>
+<p class="when">Sunday, 28 February 2027<br><b>8:00 AM</b></p></article>
+
+<!-- EVENT -->
+<article>
+<img src="wedding.jpg" alt="">
+<h3>Hasta Melap</h3>
+<p>The sacred joining of hands</p>
+<p class="when">Sunday, 28 February 2027<br><b>12:36 PM</b></p></article>
+</section>
+
+<section>
+<h2>Venue</h2>
+<p><b>Bombay Grain</b></p>
+<a class="btn" href="https://maps.app.goo.gl/w3AEhHfVxMw76NtV9" target="_blank" rel="noopener">Get directions</a>
+</section>
+
+<!-- ===== SIGN OFF ===== -->
+<footer>
+<p>With love,<br>Trivedi Family</p>
+<img src="lotus-pond.jpg" alt=""></footer>
+
+</main>
+<script>const RSVP_URL = ''</script>
+<script>
+// ===== COUNTDOWN, MUSIC, ANIMATION =====
+const song = new Audio('music.mp3')
+song.loop = true
+const player = document.createElement('button')
+player.className = 'player'
+player.onclick = () => (song.paused ? song.play() : song.pause())
+song.onplay = () => (player.textContent = '♪ Pause')
+song.onpause = () => (player.textContent = '♪ Play')
+
+const cover = document.getElementById('cover')
+const items = document.querySelectorAll('header, main > section:not(:has(article)), article, footer')
+items.forEach(el => el.classList.add('reveal'))
+document.getElementById('open').onclick = () => {
+  cover.classList.add('gone')
+  player.textContent = '♪ Play'
+  document.body.appendChild(player)
+  song.play().catch(() => {})
+  setTimeout(() => cover.remove(), 2100)
+  // sections and events animate in as the guest scrolls
+  const watch = new IntersectionObserver(list => list.forEach(x => {
+    if (x.isIntersecting) x.target.classList.add('show')
+  }), { threshold: 0.12 })
+  setTimeout(() => items.forEach(el => watch.observe(el)), 900)
+}
+
+const wedding = new Date('2027-02-28T12:36:00+05:30')
+const count = document.getElementById('count')
+function tick() {
+  const s = Math.floor((wedding - Date.now()) / 1000)
+  if (s <= 0) return (count.textContent = 'The celebrations have begun!')
+  const parts = { Days: s / 86400, Hours: (s / 3600) % 24, Mins: (s / 60) % 60, Secs: s % 60 }
+  count.innerHTML = Object.entries(parts).map(([k, v]) => `<div><b>${Math.floor(v)}</b>${k}</div>`).join('')
+}
+tick()
+setInterval(tick, 1000)
+
+const form = document.getElementById('rsvp')
+if (form) {
+const msg = document.getElementById('msg')
+const guests = form.elements.guests
+form.elements.attending.onchange = e => {
+  const no = e.target.value === 'No'
+  guests.hidden = guests.disabled = no
+}
+form.onsubmit = async e => {
+  e.preventDefault()
+  if (!RSVP_URL) return (msg.textContent = 'RSVP is not connected yet.')
+  const button = form.querySelector('button')
+  const data = new URLSearchParams(new FormData(form))
+  button.disabled = true
+  msg.textContent = 'Sending…'
+  try {
+    const result = await (await fetch(RSVP_URL, { method: 'POST', body: data })).json()
+    if (!result.ok) throw new Error()
+    msg.textContent = 'Thank you! Your reply has been saved.'
+    form.reset()
+    guests.hidden = guests.disabled = false
+  } catch {
+    msg.textContent = 'Could not send. Please try again.'
+  }
+  button.disabled = false
+}
+}
+</script>
+</body></html>
